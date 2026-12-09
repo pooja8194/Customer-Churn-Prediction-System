@@ -48,8 +48,8 @@ Customer churn is a major challenge for businesses. This project aims to predict
 
 ## Project Documentation
 
-- Customer Churn Prediction Report (PDF)
-- Customer Churn Prediction System (PPT)
+- [Project Report (PDF)](Customer%20Churn%20Prediction%20Report%20.pdf)
+- [Project Presentation (PPT)](Customer-Churn-Prediction-System.pptx)
 
 ## Future Enhancements
 
